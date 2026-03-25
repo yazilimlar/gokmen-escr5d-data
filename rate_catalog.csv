@@ -1,0 +1,13 @@
+scope_id,cost_unit_basis,material_unit_cost,material_unit_basis,labor_mh_per_unit,labor_unit_basis,equip_mh_per_unit,equip_unit_basis,billing_unit_price,billing_unit_basis,crew_size,production_rate_per_shift,production_unit_basis,freight_per_ton,handling_per_piece,density_lb_per_cf,weight_lb_per_ft,notes
+RET_SHEET_NZ42,TON/SF/EA blended,1450,TON,0.11,SF,0.07,SF,180,SF,6,15,pieces_per_8hr_shift,35,50,,97,NZ 42 test basis with pay-item revenue by SF and direct cost by tonnage/SF/piece.
+RET_DEADMAN_SHEET,TON/SF/EA blended,1450,TON,0.11,SF,0.07,SF,165,SF,5,18,pieces_per_8hr_shift,35,50,,97,Uses same section family as floodwall sheet until revised.
+RET_TIEROD_RELATIONAL,LF + EA hardware,16,LF,0.45,LF,0.08,LF,1850,EA,5,14,EA_per_8hr_shift,,,,25.5,Billing by each tie rod; material and labor by LF.
+GEO_DSM_FIELD,CY,120,CY,0.75,CY,0.45,CY,450,CY,5,120,CY_per_8hr_shift,,,150,,Testing basis for treated volume.
+EARTH_CA_FILL,CY,35,CY,0.12,CY,0.08,CY,75,CY,4,800,CY_per_8hr_shift,,,139,,Fill to target elevation testing basis.
+PRECAST_ESPLANADE_BLOCK,EA,7600,EA,6.5,EA,2.4,EA,12500,EA,6,10,EA_per_8hr_shift,,1,150,,One crane pick per unit testing basis.
+FIN_SIDEWALK,SY,48,SY,0.32,SY,0.07,SY,95,SY,5,240,SY_per_8hr_shift,,,,,Excludes ADA specials and subbase in starter model.
+FIN_CURB,LF,22,LF,0.12,LF,0.03,LF,65,LF,4,420,LF_per_8hr_shift,,,,,Generic vertical curb testing basis.
+UTIL_SEWER,LF,165,LF,0.36,LF,0.18,LF,420,LF,5,180,LF_per_8hr_shift,,,,,Starter line-item basis; structures separated later.
+GEO_RIGID_INCLUSION,LF,120,LF,0.22,LF,0.18,LF,280,LF,5,250,LF_per_8hr_shift,,,,,Excludes load transfer platform in starter model.
+GEO_PVD,LF,6,LF,0.05,LF,0.03,LF,18,LF,4,3500,LF_per_8hr_shift,,,,,Starter PVD basis without smear correction.
+GEO_STONE_COLUMN,CY,140,CY,0.42,CY,0.33,CY,290,CY,5,160,CY_per_8hr_shift,,,110,,Starter stone column basis without bulking factor.

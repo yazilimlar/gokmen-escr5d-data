@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="1sUasBtgKXBMiD0mnKmTXRbIS9IZ0rlW-">
+	<name>escr yen</name>
+	<gx:CascadingStyle kml:id="__managed_style_3D30BC9AB23E5A77E2FF">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_21AC4431023E5A77E2FF">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_3D30BC9AB23E5A77E2FF</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0D0D787C6A3E5A77E300</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0D0D787C6A3E5A77E300">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_29C24A51393E5A76330F">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>18</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1419C5C0D83E5A76330F">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>12</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0BD280D7753E5A76330F">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1419C5C0D83E5A76330F</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_29C24A51393E5A76330F</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0C1F4F6FD93E5A75FA4C">
+		<name>Shared Path Centerline</name>
+		<LookAt>
+			<longitude>-73.97364125257768</longitude>
+			<latitude>40.7282400978934</latitude>
+			<altitude>38.75473485482346</altitude>
+			<heading>-113.2145457788252</heading>
+			<tilt>13.30626299267945</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>831.9194145752408</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BD280D7753E5A76330F</styleUrl>
+		<LineString>
+			<coordinates>
+				-73.98437308783014,40.71043500698519,0 -73.98177628118559,40.71053196472194,0 -73.98088051109399,40.71061696884925,0 -73.97984942916905,40.7108288511649,0 -73.97920757844962,40.7109918791617,0 -73.97848353819414,40.71133531523644,0 -73.97821881405737,40.71159423167336,0 -73.97778835048578,40.71194841636428,0 -73.97717722126711,40.71304238020154,0 -73.97654704326013,40.71426008751167,0 -73.97590716530692,40.71551996315988,0 -73.97481189554148,40.71828828136037,0 -73.97471800232114,40.71922542979412,0 -73.97449522774556,40.71997053026762,0 -73.97443675973845,40.72035024179176,0 -73.9743829441891,40.72073733459896,0 -73.97422896845524,40.72143142713337,0 -73.97416520968527,40.72197159571495,0 -73.97402528371161,40.72240963758553,0 -73.9736812286382,40.72315300462392,0 -73.97289633228783,40.72446242117239,0 -73.97260292219477,40.72495015350752,0 -73.97228408030634,40.72538854070696,0 -73.9720851597469,40.72586315693026,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="040CE7BA853E5A77E2F7">
+		<name>Stone Column</name>
+		<LookAt>
+			<longitude>-73.97957753082977</longitude>
+			<latitude>40.70759203234185</latitude>
+			<altitude>0.4052871394659596</altitude>
+			<heading>-100.3725247540875</heading>
+			<tilt>26.0791315944235</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1582.595780770644</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21AC4431023E5A77E2FF</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-73.9765671950166,40.7122173777928,0 -73.97657694051347,40.7126029972597,0 -73.97646758933058,40.71303889883371,0 -73.97595923682162,40.71392953654703,0 -73.9760815038572,40.7141328129445,0 -73.97655945341454,40.7135961232306,0 -73.97712482131,40.71280389120116,0 -73.97764303165062,40.71194682308698,0 -73.97816482867131,40.71132894670509,0 -73.97824763571562,40.71114853675342,0 -73.97782607114674,40.71102215458302,0 -73.9765671950166,40.7122173777928,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="00E72BADC73E5A8180C1">
+		<name>Wick Drain Area 01</name>
+		<LookAt>
+			<longitude>-73.97428167884424</longitude>
+			<latitude>40.71923651977786</latitude>
+			<altitude>2.492638359327357</altitude>
+			<heading>-64.5959406040064</heading>
+			<tilt>0.3020001612915985</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>860.2657113026364</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21AC4431023E5A77E2FF</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-73.97428832604609,40.71854137329918,0 -73.97389291582154,40.7184876067735,0 -73.97362408244931,40.71938991821762,0 -73.97342958960554,40.72002368858443,0 -73.97370813737102,40.72017671938959,0 -73.9740313390443,40.71953649118714,0 -73.97415648539703,40.71891369505379,0 -73.97428832604609,40.71854137329918,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0BEC91DD2E3E5A820339">
+		<name>Wick Drain Area 02</name>
+		<LookAt>
+			<longitude>-73.97418911782721</longitude>
+			<latitude>40.72070012021521</latitude>
+			<altitude>22.68294523825538</altitude>
+			<heading>-64.59513799630307</heading>
+			<tilt>0.3020186582338455</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1250.57259068446</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21AC4431023E5A77E2FF</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-73.97367163110093,40.72097663933036,0 -73.973140720465,40.72096002989777,0 -73.97292212777157,40.72184180581161,0 -73.97329211246823,40.72174777993325,0 -73.97367163110093,40.72097663933036,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="07286432C23E5A8250A3">
+		<name>Rigid Inclusion Area 01</name>
+		<LookAt>
+			<longitude>-73.97371144829235</longitude>
+			<latitude>40.72292791092226</latitude>
+			<altitude>23.58164707626078</altitude>
+			<heading>-64.5945848177489</heading>
+			<tilt>0.3020045487088221</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>952.883861896262</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21AC4431023E5A77E2FF</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-73.97349034971978,40.72208539252134,0 -73.97307013123567,40.72196804929163,0 -73.97292808741688,40.72226459723448,0 -73.97262745828182,40.72265823902168,0 -73.97316670362829,40.72278534543036,0 -73.97349034971978,40.72208539252134,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="01F92351533E5A83CDC0">
+		<name>Floodwall Sheet 001</name>
+		<LookAt>
+			<longitude>-73.97087050436112</longitude>
+			<latitude>40.72457149099642</latitude>
+			<altitude>-0.1884331556656482</altitude>
+			<heading>5.526526447418855</heading>
+			<tilt>0.07138963920743942</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>898.1823169368727</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BD280D7753E5A76330F</styleUrl>
+		<LineString>
+			<coordinates>
+				-73.98453003104296,40.7104834657929,0 -73.98422095822441,40.71038179911258,0 -73.98388183752863,40.71039869853755,0 -73.98110429386948,40.71059150845577,0 -73.97894685277252,40.71107898442421,0 -73.97839731234097,40.71134420658927,0 -73.97764584622642,40.71203421218985,0 -73.97741181837934,40.71231800701089,0 -73.9768655775884,40.71346550610899,0 -73.97622885758567,40.7146139016421,0 -73.97579625634189,40.71568082929356,0 -73.97500392887038,40.71545068808381,0 -73.97452825742029,40.716402639921,0 -73.97444923186764,40.71658747732663,0 -73.97445547998558,40.71676287305752,0 -73.9744167948119,40.71693993414041,0 -73.97429398765244,40.71715250759925,0 -73.97414243215948,40.71719234690621,0 -73.97384750787482,40.71788143077143,0 -73.97358867348022,40.71864333546433,0 -73.9732774703248,40.7197744928558,0 -73.97308126939969,40.72047012255457,0 -73.97296460734233,40.7211058975855,0 -73.97290376527083,40.72146028026765,0 -73.97236836507588,40.72358053640038,0 -73.97202823790373,40.725259596047,0 -73.97189185214334,40.7258209367611,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="02E056A3E33E5A849C01">
+		<name>Deadman Sheeting 001</name>
+		<LookAt>
+			<longitude>-73.97158901202582</longitude>
+			<latitude>40.72389193563794</latitude>
+			<altitude>0.4053859795349091</altitude>
+			<heading>5.526517731111534</heading>
+			<tilt>0.07139716369699034</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1571.28678107023</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BD280D7753E5A76330F</styleUrl>
+		<LineString>
+			<coordinates>
+				-73.97831299229061,40.71088258591333,0 -73.97744445093565,40.71155019379447,0 -73.97668088415726,40.71239151969129,0 -73.97532801483436,40.71511588578493,0 -73.97487036382535,40.71617649715566,0 -73.97399737469718,40.71827475175786,0 -73.97349262501984,40.72050841216723,0 -73.97300268457781,40.72292928361724,0 -73.97236709453718,40.72487883314614,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0CF632F5723E5A859CD8">
+		<name>CA Fill 001</name>
+		<LookAt>
+			<longitude>-73.97158901202582</longitude>
+			<latitude>40.72389193563794</latitude>
+			<altitude>0.4053859795349091</altitude>
+			<heading>5.526517731111534</heading>
+			<tilt>0.07139716369699034</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1571.28678107023</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21AC4431023E5A77E2FF</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-73.97383631184951,40.72247138510489,0 -73.97419804431271,40.72044351397665,0 -73.97326489522882,40.72038111657908,0 -73.9721013044348,40.72524112200757,0 -73.9722775824446,40.72547920892481,0 -73.97383631184951,40.72247138510489,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="023A87864A3E5A85F148">
+		<name>CA Fill 002</name>
+		<LookAt>
+			<longitude>-73.97299714157872</longitude>
+			<latitude>40.72008740616226</latitude>
+			<altitude>-0.8316388512232009</altitude>
+			<heading>5.525407902392913</heading>
+			<tilt>0.07140018006696024</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1841.027311577636</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21AC4431023E5A77E2FF</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-73.97553274845978,40.71609129452335,0 -73.97505973192528,40.71599293645193,0 -73.97326057870572,40.72074853460687,0 -73.97416955665459,40.72084919514636,0 -73.97553274845978,40.71609129452335,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0A89280F343E5A865F4F">
+		<name>CA Fill 003</name>
+		<LookAt>
+			<longitude>-73.97806412198388</longitude>
+			<latitude>40.71321239997427</latitude>
+			<altitude>3.327770873626026</altitude>
+			<heading>5.522755811770183</heading>
+			<tilt>0.07139562232601104</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1434.787130581535</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21AC4431023E5A77E2FF</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-73.97687339066223,40.71302680716223,0 -73.97886300345056,40.71092741857414,0 -73.97825546241528,40.71069453880146,0 -73.97729915014254,40.71133889953153,0 -73.97510657448505,40.71516959335759,0 -73.97572073734337,40.71551844105187,0 -73.97687339066223,40.71302680716223,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="025EA2E1293E5A875074">
+		<name>Soccer Field 001</name>
+		<LookAt>
+			<longitude>-73.97310676528068</longitude>
+			<latitude>40.72209570925157</latitude>
+			<altitude>3.215136982635534</altitude>
+			<heading>5.526834335068118</heading>
+			<tilt>0.07138360050177225</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>363.1347134827956</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21AC4431023E5A77E2FF</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-73.97367884154367,40.72248601431382,0 -73.97398720277138,40.72114559929464,0 -73.97382110538059,40.7209954158315,0 -73.9735159378907,40.72092996183061,0 -73.97318166350013,40.72099824871002,0 -73.97302664548351,40.72122910235019,0 -73.97282885009967,40.72216592276331,0 -73.97282186604949,40.7223869551323,0 -73.9730169584184,40.72247163452039,0 -73.97317769226143,40.72249929572033,0 -73.97367884154367,40.72248601431382,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0689A154AA3E5A879FD0">
+		<name>Tennis Courts</name>
+		<LookAt>
+			<longitude>-73.97447196955953</longitude>
+			<latitude>40.71692661809127</latitude>
+			<altitude>2.541192770447085</altitude>
+			<heading>5.525987016443613</heading>
+			<tilt>0.07138422023160874</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>419.2313645028481</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21AC4431023E5A77E2FF</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-73.97534811285192,40.7161607155634,0 -73.97490814958282,40.71609974912736,0 -73.97444951781121,40.71718348217607,0 -73.97484076229695,40.71732370678946,0 -73.97534811285192,40.7161607155634,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="069B749C653E5A8927D0">
+		<name>New Esplanade Centerline</name>
+		<LookAt>
+			<longitude>-73.97254645563719</longitude>
+			<latitude>40.72592693675968</latitude>
+			<altitude>3.192049245985977</altitude>
+			<heading>-29.77853202125715</heading>
+			<tilt>8.763533936240268</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>606.8847184617334</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BD280D7753E5A76330F</styleUrl>
+		<LineString>
+			<coordinates>
+				-73.97680020135874,40.71149578667657,0 -73.97669489642904,40.71162063652209,0 -73.9766044322199,40.71173213624128,0 -73.97651932988931,40.71184286100087,0 -73.97647946792084,40.71191141882172,0 -73.9763700244483,40.71208549901291,0 -73.97627162906362,40.71227466842063,0 -73.97623527511507,40.71237627025581,0 -73.97613517433265,40.71255626583746,0 -73.97597432503845,40.71301765492361,0 -73.97571775529781,40.71351849252662,0 -73.9755387248409,40.71388812507374,0 -73.97547099572263,40.71406301522038,0 -73.97527149750094,40.71443055800055,0 -73.97503198883315,40.71498047389404,0 -73.97465922868457,40.71579808089424,0 -73.97443348511503,40.71634586727516,0 -73.97442434339264,40.71642439043066,0 -73.97406171007432,40.71738041157585,0 -73.97371455686203,40.71835500397177,0 -73.97338660572143,40.71942037812006,0 -73.97319503490735,40.72013338149521,0 -73.9729707042806,40.72103422652938,0 -73.97246509875517,40.7230824480387,0 -73.97216569614379,40.72422917335501,0 -73.97201198265982,40.72493894421358,0 -73.97187884605322,40.72577761311955,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0A8572ED873E5A8A055C">
+		<name>Curb Type A 001</name>
+		<LookAt>
+			<longitude>-73.9740279484314</longitude>
+			<latitude>40.71804853465647</latitude>
+			<altitude>3.501210132721277</altitude>
+			<heading>-29.77945000121876</heading>
+			<tilt>8.763630574098078</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>677.4211529485183</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BD280D7753E5A76330F</styleUrl>
+		<LineString>
+			<coordinates>
+				-73.97536664158588,40.71625131284501,0 -73.97479381708223,40.71741473071211,0 -73.97424589651466,40.71849996594758,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0657CB8BDF3E5A8A5659">
+		<name>Curb Type A 002</name>
+		<LookAt>
+			<longitude>-73.9738994643443</longitude>
+			<latitude>40.72027064336199</latitude>
+			<altitude>13.58220757964185</altitude>
+			<heading>-29.77936618130359</heading>
+			<tilt>8.763616598269438</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>667.221155022271</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BD280D7753E5A76330F</styleUrl>
+		<LineString>
+			<coordinates>
+				-73.97419247368539,40.71986789772634,0 -73.97336408532301,40.72050962561624,0 -73.97370314254869,40.72105895883399,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="05EEEB430B3E5A8A9606">
+		<name>Curb Type B 001</name>
+		<LookAt>
+			<longitude>-73.97360654841563</longitude>
+			<latitude>40.7237112909639</latitude>
+			<altitude>3.372008431401325</altitude>
+			<heading>-29.77917510128588</heading>
+			<tilt>8.763630753249517</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>677.5519209641061</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BD280D7753E5A76330F</styleUrl>
+		<LineString>
+			<coordinates>
+				-73.97370388429387,40.72259216344901,0 -73.97315117237272,40.72282718614496,0 -73.97299232385177,40.72374830251663,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="03FD4DE0E03E5A8B0323">
+		<name>Sewer Line 001</name>
+		<LookAt>
+			<longitude>-73.97321823725247</longitude>
+			<latitude>40.72264247641363</latitude>
+			<altitude>16.60152636762471</altitude>
+			<heading>-29.77892176625804</heading>
+			<tilt>8.763612412414657</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>664.1662083610573</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BD280D7753E5A76330F</styleUrl>
+		<LineString>
+			<coordinates>
+				-73.97319174001626,40.72383115593139,0 -73.97277257966246,40.72379664201237,0 -73.97282582458342,40.72283375101919,0 -73.9733138611664,40.7218369933296,0 -73.97388196714135,40.72143955426696,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="04A65D49793E5A8B5176">
+		<name>Sewer Line 002</name>
+		<LookAt>
+			<longitude>-73.97329040953896</longitude>
+			<latitude>40.72030463383071</latitude>
+			<altitude>3.192224933999874</altitude>
+			<heading>-29.77896887467971</heading>
+			<tilt>8.763631002510987</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>677.7338651190804</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BD280D7753E5A76330F</styleUrl>
+		<LineString>
+			<coordinates>
+				-73.97376124276138,40.72115341284251,0 -73.97381370035895,40.72041793280815,0 -73.97380816451263,40.7194704051896,0 -73.97438566004136,40.71863123676535,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="072B1953E93E5AA09B49">
+		<name>Deep Soil Mixing (DSM)</name>
+		<LookAt>
+			<longitude>-73.97225313429585</longitude>
+			<latitude>40.7232426393558</latitude>
+			<altitude>0.4104200341536668</altitude>
+			<heading>-29.7791907942047</heading>
+			<tilt>8.763619615049807</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>669.4218680814811</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_21AC4431023E5A77E2FF</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-73.97375206546954,40.72235310056561,0 -73.97286449697981,40.72218654938251,0 -73.97248665745346,40.72356032800204,0 -73.97287299904838,40.72386834674927,0 -73.97375206546954,40.72235310056561,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+</Document>
+</kml>

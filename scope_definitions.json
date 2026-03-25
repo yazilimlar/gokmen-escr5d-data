@@ -1,0 +1,55 @@
+[
+  {
+    "scope_id": "RET_SHEET_NZ42",
+    "kml_target": "Floodwall Sheet 001",
+    "geometry_type": "line",
+    "pitch_ft": 2.296,
+    "weight_lb_per_ft": 97.0,
+    "top_elevation_ft": 5.0,
+    "tip_elevation_ft": -55.0
+  },
+  {
+    "scope_id": "RET_DEADMAN_SHEET",
+    "kml_target": "Deadman Sheeting 001",
+    "geometry_type": "line",
+    "pitch_ft": 2.296,
+    "weight_lb_per_ft": 97.0,
+    "top_elevation_ft": 5.0,
+    "tip_elevation_ft": -25.0
+  },
+  {
+    "scope_id": "RET_TIEROD_RELATIONAL",
+    "kml_target_parent": "Floodwall Sheet 001",
+    "kml_target_child": "Deadman Sheeting 001",
+    "geometry_type": "connector",
+    "spacing_ft": 12.0,
+    "z_elevation_ft": 5.0,
+    "weight_lb_per_ft": 25.5
+  },
+  {
+    "scope_id": "GEO_DSM_FIELD",
+    "kml_target": "Deep Soil Mixing (DSM)",
+    "geometry_type": "polygon",
+    "diameter_ft": 2.0,
+    "depth_ft": 50.0,
+    "spacing_ft": 4.0,
+    "pattern": "hexagonal",
+    "waste_factor": 0.15
+  },
+  {
+    "scope_id": "EARTH_CA_FILL",
+    "kml_target": "CA Fill 001",
+    "geometry_type": "polygon",
+    "target_elevation_ft": 18.0,
+    "density_lb_per_cf": 139.0
+  },
+  {
+    "scope_id": "PRECAST_ESPLANADE",
+    "kml_target": "New Esplanade Centerline",
+    "geometry_type": "line",
+    "block_length_ft": 8.0,
+    "block_width_ft": 4.0,
+    "block_height_ft": 8.0,
+    "density_lb_per_cf": 150.0
+  }
+]
